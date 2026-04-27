@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autoškola Petr - vozový park</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <meta name="description"
+        content="Autoškola v Dobrušce - kvalitní přístup, přátelští instruktoři a hlavně kvalitní výuka. Neváhejte a zavolejte nám hned. řidičský průkaz skupin: T, B, C, CE, D. E-mail: petr.autobusy@seznam.cz Tel: +420 777 622 110">
+    <meta name="author" content="Michal Prause">
+    <meta name="robots" content="index, follow">
+  <link rel="icon" href="image/favicon3.png" type="image/x-icon" />
+</head>
+
+<body id="noscroll">
+    <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+    <header>
+
+        <a href="index.html">
+            <img src="image/path47.png" alt="logo">
+        </a>
+
+        <div class="menu-icon" onclick="toggleMenu()">&#9776;</div>
+
+        <nav id="nav" class="nav">
+            <ul>
+                <li><a href="index.html">autoškola</a></li>
+                <li><a href="kurzy.html">kurzy</a></li>
+                <li><a href="vozovy-park.html">vozový park</a></li>
+                <li><a href="autodoprava.html">autodoprava</a></li>
+                <li><a href="kontakty.html">kontakty</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="autodoprava">
+        <h2>Naše vozidla: </h2>
+
+        <div class="invidividual">
+
+            <div class="no-border">
+                <img src="image/vozovy-park/IMG-20250718-WA0001.jpg" alt="">
+                <img src="image/vozovy-park/IMG-20250718-WA0007.jpg" alt="">
+                <img src="image/vozovy-park/IMG-20250718-WA0005.jpg" alt="">
+                <div class="vozovy-park">
+                    <ul>
+                        <li>
+                            <p>Škoda fabia IV</p>
+                        </li>
+                        <!--<li><p>Mercedes-Benz-Tourismo</p></li> -->
+                        <li>
+                            <p>Bětka <small>(IRISBUS-C956)</small></p>
+                        </li>
+                        <li>
+                            <p>Cyrda <small>(IRISBUS-C955)</small></p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div>
+            <h3>Kontakty</h3>
+            <div>
+                <h4>Jan Petr</h4>
+                <p><a href="tel:+420777622110">+420 777 622 110</a></p>
+                <p><a href="mailto:petr.autobusy@seznam.cz">petr.autobusy@seznam.cz</a></p>
+                <p>IČO: 22 50 35 52</p>
+                <p>DIČ: CZ 8106013399</p>
+            </div>
+        </div>
+
+        <div>
+            <h3>Odkazy</h3>
+            <div>
+                <ul>
+                    <li><a href="kurzy.html">kurzy</a></li>
+                    <li><a href="index.html">autoškola</a></li>
+                    <li><a href="autodoprava.html">autodoprava (od 1.7.2025)</a></li>
+                    <li><a href="kontakty.html">kontakty</a></li>
+                    <li><a href="vozovy-park.html">vozový park</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            let menu = document.getElementById("nav");
+            let overlay = document.getElementById("overlay");
+            let noscroll = document.getElementById("noscroll");
+
+            if (menu.classList.contains("show")) {
+                menu.classList.remove("show");
+                overlay.classList.remove("show");
+                noscroll.classList.remove("show")
+            } else {
+                menu.classList.add("show");
+                overlay.classList.add("show");
+                noscroll.classList.add("show")
+            }
+        }
+    </script>
+
+</body>
+
+</html>
